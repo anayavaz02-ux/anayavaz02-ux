@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Anaya 👋
 
-<!--
-**anayavaz02-ux/anayavaz02-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Undergraduate student in Economics, Mathematics & Statistics  
+📊 Interested in Marketing Analytics, Consumer Behavior & Data-Driven Decision Making  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I Do
+
+I build data analytics projects that explore:
+
+- How users behave  
+- How businesses can use data to improve decisions  
+- How personalization impacts engagement and conversions  
+
+---
+
+## 🚀 Featured Projects
+
+🔹 **Personalized Recommendation System**  
+Built a collaborative filtering model to recommend products based on user behavior and improve cross-selling opportunities  
+
+🔹 **Interest-Based Ad Targeting System**  
+Simulated how platforms infer user interests and deliver personalized ads using behavioral data  
+
+---
+
+## 🛠️ Tools & Skills
+
+- Python (Pandas, NumPy)  
+- SQL  
+- Data Analysis & Visualization  
+- Business & Marketing Insights  
+
+---
+
+## 🎯 Career Goals
+
+Interested in roles in:
+- Marketing Analytics  
+- Data Analytics  
+
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/anaya-vaz/
+
